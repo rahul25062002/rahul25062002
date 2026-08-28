@@ -1,6 +1,6 @@
-# Rahul.k
+# Rahul .k
 
-Software Engineer with 1+ years of experience building and maintaining **production-grade web applications**.
+Software Engineer with 2+ years of experience building and maintaining **production-grade web applications**.
 
 I work primarily on **backend and full-stack development**, contributing to scalable systems used by real users in live environments. Currently working at **Webkul**, where I develop and maintain enterprise e-commerce modules supporting **thousands of stores globally**.
 
@@ -16,16 +16,18 @@ I work primarily on **backend and full-stack development**, contributing to scal
 - **Payment Gateway Integrations**
 
 ### Frontend
-- **React.js, Next.js**
+- **React.js,Angular, Next.js**
 - **Redux**
 - **Tailwind CSS**
 
 ### Databases
+- **MSSQL**
 - **MongoDB**
 - **MySQL**
 
 ### Tools & Concepts
-- Git & GitHub  
+- Git & GitHub 
+- Docker
 - Postman  
 - Clean Architecture  
 - Modular Code Design  
